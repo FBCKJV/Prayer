@@ -29,7 +29,7 @@ ZIP_FOLDER = "prayer-chain"
 
 # Tracked files that never go in the generic copy.
 SKIP_FILES = {"CNAME", "FBC Logo transparent.png", "README.md", ZIP.name}
-SKIP_DIRS = ("docs/", "tools/", "generic/")
+SKIP_DIRS = ("docs/", "tools/", "generic/", ".claude/")
 
 TEXT_EXT = {".html", ".js", ".json", ".css", ".md", ".rules", ".svg", ".txt"}
 
