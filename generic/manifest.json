@@ -6,7 +6,7 @@
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#eaf3fb",
   "theme_color": "#52a9f0",
   "categories": ["lifestyle", "social"],
